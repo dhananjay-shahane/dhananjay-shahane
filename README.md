@@ -40,6 +40,7 @@ More projects: https://dhananjay-shahane.vercel.app/projects
 - 📅 Book a 1:1 call: https://topmate.io/dhananjay_shahane
 - 🧑‍💻 Fiverr: https://www.fiverr.com/dhananjaysh24
 - ✉️ Email: dhananjayshahane@yahoo.com
+- 💬 WhatsApp: https://wa.me/917350736478
 
 Open to freelance, contract and project-based work. DM "WEBSITE" on Instagram
 or reach out through my portfolio to start a project.
