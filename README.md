@@ -49,6 +49,12 @@ Websites start at ₹14,999 with 50% advance to begin.
 | **Swara Cake Shop** — cake ordering e-commerce | Next.js, PostgreSQL | [swara-cake-shop.vercel.app](https://swara-cake-shop.vercel.app) |
 | **Workbitz-AI** — AI consultancy platform | Next.js, FastAPI | [workbitz-ai.com](https://www.workbitz-ai.com) |
 | **Dental Clinic** — clinic website with appointment booking | Next.js, React.js | [Demo](https://dental-clinic-siite.vercel.app) |
+| **IDSID** — corporate strategic advisory platform | Next.js, Node.js | [idsid.in](https://www.idsid.in) |
+| **BlessTechs** — IT consulting and cloud platform | Next.js, Tailwind CSS | [blesstechs.com](https://blesstechs.com) |
+| **Eqaaya** — fashion and haute couture digital experience | WordPress | [eqaaya.com](https://eqaaya.com) |
+| **Highway Drive** — vehicle booking and fleet tracking | Flutter, Python | [highwaydrive.in](https://highwaydrive.in) |
+| **CDS10** — Central Defence Studies platform | Next.js | [cds10.in](https://www.cds10.in) |
+| **ARRTECH** — enterprise software and data solutions | Next.js, Node.js | [arrtech.in](https://arrtech.in) |
 
 More projects: https://dhananjay-shahane.vercel.app/projects
 
