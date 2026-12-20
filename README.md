@@ -17,6 +17,8 @@ web and mobile products, working remotely.
 - 📱 Flutter mobile apps
 - 🐛 Website bug fixing, speed improvement and SEO-ready setup
 
+Websites start at ₹14,999 with 50% advance to begin.
+
 ## Tech stack
 
 `Next.js` `React.js` `TypeScript` `Tailwind CSS` `Node.js` `Flutter`
